@@ -1,0 +1,1729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Right Connection Plumbing | Premium Plumbing Services | San Antonio, TX</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* ====== ULTRA PREMIUM VARIABLES ====== */
+        :root {
+            --primary: #0A2463; /* Deep Navy Blue */
+            --secondary: #1E40AF; /* Royal Blue */
+            --accent: #F59E0B; /* Amber Gold */
+            --accent-glow: #FBBF24; /* Bright Gold */
+            --electric: #3B82F6; /* Electric Blue */
+            --neon: #10B981; /* Emerald Green */
+            --light: #F8FAFC;
+            --dark: #0F172A;
+            --gray: #64748B;
+            --success: #10B981;
+            --gradient: linear-gradient(135deg, var(--primary) 0%, #1E3A8A 50%, var(--dark) 100%);
+            --gradient-gold: linear-gradient(135deg, var(--accent) 0%, #D97706 50%, var(--accent-glow) 100%);
+            --transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            --shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --shadow-glow: 0 0 30px rgba(245, 158, 11, 0.3);
+            --radius: 20px;
+            --radius-lg: 35px;
+            --glass: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        /* ====== RESET & BASE ====== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: white;
+            background-color: var(--dark);
+            overflow-x: hidden;
+            line-height: 1.8;
+            font-weight: 400;
+            background: radial-gradient(circle at 50% 0%, var(--primary) 0%, var(--dark) 70%);
+            min-height: 100vh;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: 4.5rem;
+            letter-spacing: -1.5px;
+            background: linear-gradient(135deg, #F59E0B 0%, #FBBF24 50%, #FDE68A 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 10px 30px rgba(245, 158, 11, 0.2);
+        }
+
+        h2 {
+            font-size: 3.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        h3 {
+            font-size: 2.2rem;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            margin-bottom: 1.5rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        section {
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px 42px;
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.125rem;
+            letter-spacing: 0.5px;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            gap: 12px;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: -1;
+            transition: var(--transition);
+        }
+
+        .btn:hover:before {
+            width: 100%;
+        }
+
+        .btn-primary {
+            background: var(--gradient-gold);
+            color: var(--dark);
+            box-shadow: var(--shadow), var(--shadow-glow);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 35px 60px -15px rgba(0, 0, 0, 0.3), 0 0 50px rgba(245, 158, 11, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid var(--accent);
+            backdrop-filter: blur(10px);
+            background: var(--glass);
+        }
+
+        .btn-secondary:hover {
+            background: var(--accent);
+            color: var(--dark);
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .btn-accent {
+            background: transparent;
+            color: var(--neon);
+            border: 2px solid var(--neon);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-accent:before {
+            background: rgba(16, 185, 129, 0.1);
+        }
+
+        .btn-accent:hover {
+            color: white;
+            background: var(--neon);
+            transform: translateY(-8px);
+            box-shadow: 0 0 40px rgba(16, 185, 129, 0.4);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-header h2 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .section-header p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.4rem;
+            color: var(--gray);
+        }
+
+        .divider {
+            width: 100px;
+            height: 4px;
+            background: var(--gradient-gold);
+            margin: 0 auto 30px;
+            border-radius: 2px;
+            position: relative;
+        }
+
+        .divider:after {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 8px;
+            background: var(--accent);
+            border-radius: 4px;
+        }
+
+        .gold-text {
+            color: var(--accent);
+            text-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+        }
+
+        .neon-text {
+            color: var(--neon);
+            text-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+        }
+
+        /* ====== PRELOADER ====== */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--dark);
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .loader {
+            width: 80px;
+            height: 80px;
+            border: 4px solid rgba(245, 158, 11, 0.1);
+            border-radius: 50%;
+            border-top-color: var(--accent);
+            border-right-color: var(--neon);
+            animation: spin 1.5s linear infinite;
+            position: relative;
+        }
+
+        .loader:after {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            border-radius: 50%;
+            border: 2px solid transparent;
+            border-top-color: var(--electric);
+            animation: spinReverse 2s linear infinite;
+        }
+
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes spinReverse {
+            100% { transform: rotate(-360deg); }
+        }
+
+        /* ====== HEADER ====== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 25px 0;
+            transition: var(--transition);
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(245, 158, 11, 0.1);
+        }
+
+        header.scrolled {
+            padding: 15px 0;
+            background: rgba(15, 23, 42, 0.98);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            z-index: 1001;
+            gap: 15px;
+        }
+
+        .logo-icon {
+            font-size: 2.5rem;
+            color: var(--accent);
+            filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.5));
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .logo-text {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #F59E0B 0%, #FBBF24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 1px;
+        }
+
+        .logo-text span {
+            color: var(--neon);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            font-size: 1.1rem;
+            position: relative;
+            padding: 10px 0;
+            transition: var(--transition);
+            letter-spacing: 0.5px;
+        }
+
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-gold);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover {
+            color: var(--accent);
+        }
+
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 2rem;
+            color: var(--accent);
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        /* ====== HERO SECTION ====== */
+        .hero {
+            min-height: 100vh;
+            padding-top: 120px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background: linear-gradient(135deg, #0A2463 0%, #1E3A8A 100%);
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .hero-bg:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 70% 30%, rgba(30, 58, 138, 0.4) 0%, transparent 50%),
+                        radial-gradient(circle at 30% 70%, rgba(245, 158, 11, 0.1) 0%, transparent 50%);
+            z-index: 2;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.3;
+            filter: brightness(0.3);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            max-width: 900px;
+            color: white;
+            margin-top: 40px;
+        }
+
+        .hero h1 {
+            margin-bottom: 30px;
+            opacity: 0;
+            animation: fadeUp 1s ease 0.5s forwards;
+        }
+
+        .hero p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.6rem;
+            margin-bottom: 50px;
+            opacity: 0;
+            animation: fadeUp 1s ease 0.8s forwards;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            opacity: 0;
+            animation: fadeUp 1s ease 1.1s forwards;
+            flex-wrap: wrap;
+            margin-bottom: 60px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 60px;
+            margin-top: 80px;
+            opacity: 0;
+            animation: fadeUp 1s ease 1.4s forwards;
+        }
+
+        .stat {
+            text-align: center;
+            position: relative;
+        }
+
+        .stat:not(:last-child):after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: -30px;
+            width: 1px;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent, var(--accent), transparent);
+        }
+
+        .stat-number {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #F59E0B 0%, #FBBF24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            color: var(--gray);
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* ====== SERVICES SECTION ====== */
+        .services {
+            position: relative;
+            background: var(--dark);
+        }
+
+        .services:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(to bottom, var(--secondary), transparent);
+            z-index: 1;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+            border-radius: var(--radius);
+            padding: 40px 35px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(245, 158, 11, 0.1);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .service-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.05), transparent);
+            z-index: -1;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent);
+            box-shadow: var(--shadow), var(--shadow-glow);
+        }
+
+        .service-card:hover:before {
+            opacity: 1;
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--dark) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+            color: var(--accent);
+            font-size: 2.5rem;
+            position: relative;
+            border: 2px solid rgba(245, 158, 11, 0.2);
+        }
+
+        .service-icon:after {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: -5px;
+            right: -5px;
+            bottom: -5px;
+            border-radius: 50%;
+            border: 1px solid rgba(245, 158, 11, 0.1);
+            animation: rotate 10s linear infinite;
+        }
+
+        @keyframes rotate {
+            100% { transform: rotate(360deg); }
+        }
+
+        .service-features {
+            list-style: none;
+            margin-top: 25px;
+        }
+
+        .service-features li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--gray);
+            font-size: 1.1rem;
+        }
+
+        .service-features li i {
+            color: var(--success);
+            font-size: 1.2rem;
+        }
+
+        /* ====== GALLERY SECTION ====== */
+        .gallery {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #f8f9ff 0%, #f0f2ff 100%);
+        }
+
+        .gallery:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(to bottom, var(--dark), transparent);
+            z-index: 1;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius);
+            overflow: hidden;
+            height: 320px;
+            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+            filter: grayscale(0.3);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+            filter: grayscale(0);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 25px;
+            background: linear-gradient(to top, rgba(15, 23, 42, 0.9), transparent);
+            color: white;
+            transform: translateY(20px);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* ====== TESTIMONIALS SECTION ====== */
+        .testimonials {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonial-slider {
+            max-width: 1000px;
+            margin: 40px auto 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonial-track {
+            display: flex;
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .testimonial-slide {
+            min-width: 100%;
+            padding: 0 20px;
+        }
+
+        .testimonial-card {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+            border-radius: var(--radius);
+            padding: 50px 45px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(245, 158, 11, 0.1);
+            position: relative;
+        }
+
+        .testimonial-card:before {
+            content: '"';
+            position: absolute;
+            top: 30px;
+            left: 30px;
+            font-family: 'Outfit', sans-serif;
+            font-size: 6rem;
+            color: var(--accent);
+            opacity: 0.1;
+            line-height: 1;
+        }
+
+        .testimonial-rating {
+            color: var(--accent);
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            display: flex;
+            gap: 5px;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .author-avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid var(--accent);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .slider-nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .slider-dot {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--gray);
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .slider-dot:before {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: -4px;
+            right: -4px;
+            bottom: -4px;
+            border-radius: 50%;
+            border: 1px solid transparent;
+            transition: var(--transition);
+        }
+
+        .slider-dot.active {
+            background: var(--accent);
+            transform: scale(1.3);
+        }
+
+        .slider-dot.active:before {
+            border-color: var(--accent);
+        }
+
+        /* ====== CTA SECTION ====== */
+        .cta-section {
+            position: relative;
+            overflow: hidden;
+            padding: 120px 0;
+        }
+
+        .cta-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .cta-bg:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(30, 58, 138, 0.9) 0%, rgba(15, 23, 42, 0.85) 100%);
+            z-index: 2;
+        }
+
+        .cta-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.4;
+            filter: brightness(0.5);
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+            color: white;
+        }
+
+        .cta-content h2 {
+            color: white;
+            margin-bottom: 25px;
+        }
+
+        .cta-content p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.5rem;
+            margin-bottom: 50px;
+        }
+
+        /* ====== CONTACT SECTION ====== */
+        .contact-form-container {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            max-width: 1000px;
+            margin: 40px auto 0;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(245, 158, 11, 0.1);
+        }
+
+        .form-header {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--dark) 100%);
+            color: white;
+            padding: 50px 45px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .form-header:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .form-header h3 {
+            color: white;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .form-header p {
+            color: rgba(255, 255, 255, 0.9);
+            position: relative;
+            z-index: 1;
+        }
+
+        #contact-form {
+            padding: 50px 45px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 30px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 12px;
+            font-weight: 600;
+            color: white;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 18px 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius);
+            font-size: 1.1rem;
+            font-family: 'Inter', sans-serif;
+            transition: var(--transition);
+            background: rgba(255, 255, 255, 0.05);
+            color: white;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.1);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        textarea.form-control {
+            min-height: 180px;
+            resize: vertical;
+        }
+
+        .form-submit {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        /* ====== FOOTER ====== */
+        footer {
+            background: linear-gradient(135deg, #1E3A8A 0%, #0F172A 100%);
+            color: white;
+            padding: 80px 0 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--accent), transparent);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .footer-logo {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: white;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .footer-logo span {
+            background: linear-gradient(135deg, #F59E0B 0%, #FBBF24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .footer-links h4,
+        .footer-contact h4 {
+            color: white;
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        .footer-links h4:after,
+        .footer-contact h4:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 70px;
+            height: 3px;
+            background: var(--gradient-gold);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links ul li a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--accent);
+            transform: translateX(8px);
+        }
+
+        .footer-contact p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1.1rem;
+        }
+
+        .footer-contact i {
+            color: var(--accent);
+            width: 24px;
+            font-size: 1.2rem;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* ====== ANIMATIONS ====== */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ====== RESPONSIVE DESIGN ====== */
+        @media (max-width: 1200px) {
+            h1 { font-size: 4rem; }
+            h2 { font-size: 3rem; }
+            .container { padding: 0 35px; }
+            .header-container { padding: 0 35px; }
+        }
+
+        @media (max-width: 992px) {
+            h1 { font-size: 3.2rem; }
+            h2 { font-size: 2.5rem; }
+            h3 { font-size: 2rem; }
+            section { padding: 80px 0; }
+            .form-row { grid-template-columns: 1fr; }
+            .hero-stats { gap: 40px; }
+            .stat-number { font-size: 3rem; }
+            .hero-btns { flex-direction: column; align-items: flex-start; }
+            .cta-section { padding: 100px 0; }
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.8rem; }
+            h2 { font-size: 2.2rem; }
+            h3 { font-size: 1.8rem; }
+            .container { padding: 0 25px; }
+            .header-container { padding: 0 25px; }
+            nav ul {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100vh;
+                background: rgba(15, 23, 42, 0.98);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                z-index: 1000;
+                gap: 30px;
+                backdrop-filter: blur(20px);
+            }
+            nav ul.active {
+                display: flex;
+            }
+            nav ul li a {
+                font-size: 1.4rem;
+                color: white;
+            }
+            .mobile-menu-btn {
+                display: block;
+            }
+            section { padding: 70px 0; }
+            .hero { padding-top: 100px; }
+            .hero p { font-size: 1.4rem; }
+            .hero-stats {
+                flex-wrap: wrap;
+                gap: 30px;
+            }
+            .stat:not(:last-child):after { display: none; }
+            .service-card, .testimonial-card, #contact-form {
+                padding: 35px 30px;
+            }
+            .services-grid { grid-template-columns: 1fr; }
+            .gallery-grid { grid-template-columns: 1fr; }
+            .form-header { padding: 40px 35px; }
+            .footer-content { gap: 40px; }
+        }
+
+        @media (max-width: 576px) {
+            h1 { font-size: 2.4rem; }
+            h2 { font-size: 2rem; }
+            h3 { font-size: 1.6rem; }
+            section { padding: 60px 0; }
+            .container { padding: 0 20px; }
+            .header-container { padding: 0 20px; }
+            .logo-text { font-size: 1.8rem; }
+            .hero { padding-top: 90px; }
+            .hero p { font-size: 1.2rem; }
+            .stat-number { font-size: 2.5rem; }
+            .btn { padding: 16px 32px; width: 100%; }
+            .footer-content { grid-template-columns: 1fr; gap: 40px; }
+            .cta-section { padding: 80px 0; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+        <p style="color: var(--accent); font-size: 1.2rem;">Loading Premium Experience...</p>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-wrench logo-icon"></i>
+                <div class="logo-text">Right <span>Connection</span></div>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-cta">
+                <button id="callNowBtn" class="btn btn-primary">
+                    <i class="fas fa-phone"></i> CALL NOW
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.1&auto=format&fit=crop&w=1920&q=80" alt="Professional Plumbing Services">
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1>Right Connection Plumbing</h1>
+                <p>Premium plumbing solutions with exceptional craftsmanship and reliable service. Connecting you to quality plumbing services that stand the test of time.</p>
+                
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-calendar-alt"></i> SCHEDULE SERVICE
+                    </a>
+                    <button id="emergencyCallBtn" class="btn btn-accent">
+                        <i class="fas fa-bolt"></i> EMERGENCY CALL
+                    </button>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">4.5</span>
+                        <span class="stat-label">Star Rating</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Premium Services</h2>
+                <div class="divider"></div>
+                <p>We provide comprehensive plumbing solutions with attention to detail and commitment to excellence in every project.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Commercial Plumbing</h3>
+                    <p>Expert plumbing solutions for commercial properties, including restaurants, offices, and industrial facilities with precision and efficiency.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Sewer connection installation</li>
+                        <li><i class="fas fa-check-circle"></i> Commercial property plumbing</li>
+                        <li><i class="fas fa-check-circle"></i> Permitting and compliance</li>
+                        <li><i class="fas fa-check-circle"></i> Large-scale plumbing systems</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Residential Plumbing</h3>
+                    <p>Complete plumbing services for homes, from routine maintenance to complex installations with premium materials and craftsmanship.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Complete system installations</li>
+                        <li><i class="fas fa-check-circle"></i> Bathroom & kitchen renovations</li>
+                        <li><i class="fas fa-check-circle"></i> Water heater services</li>
+                        <li><i class="fas fa-check-circle"></i> Emergency leak repairs</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Municipal & Water Systems</h3>
+                    <p>Specialized services for municipal water systems and connections with expertise in city compliance and regulations.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check-circle"></i> Water system connections</li>
+                        <li><i class="fas fa-check-circle"></i> Municipal compliance</li>
+                        <li><i class="fas fa-check-circle"></i> Trenching and excavation</li>
+                        <li><i class="fas fa-check-circle"></i> Utility coordination</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Work Gallery</h2>
+                <div class="divider"></div>
+                <p>Explore our portfolio of completed projects showcasing our dedication to quality plumbing work and customer satisfaction.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1621967299229-c6a9666e5c4a?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Professional Plumbing Work">
+                    <div class="gallery-overlay">
+                        <h4>Commercial Installation</h4>
+                        <p>Large-scale plumbing system installation</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Kitchen Plumbing">
+                    <div class="gallery-overlay">
+                        <h4>Kitchen Plumbing</h4>
+                        <p>Complete kitchen plumbing installation</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Construction Project">
+                    <div class="gallery-overlay">
+                        <h4>New Construction</h4>
+                        <p>Residential home plumbing system</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Commercial Building">
+                    <div class="gallery-overlay">
+                        <h4>Commercial Project</h4>
+                        <p>Office building plumbing systems</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Outdoor Plumbing">
+                    <div class="gallery-overlay">
+                        <h4>Outdoor Systems</h4>
+                        <p>Garden and outdoor water installations</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Professional Service">
+                    <div class="gallery-overlay">
+                        <h4>Professional Service</h4>
+                        <p>Expert plumbing solutions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Client Testimonials</h2>
+                <div class="divider"></div>
+                <p>See what our clients have to say about their experience with Right Connection Plumbing services.</p>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-track">
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p>"Right Connection Plumbing did a quick job for our commercial property. They handled the permitting process efficiently and passed inspection quickly. Javier was easy to work with - no BS, just professional service at the best price I found after checking with everyone in town."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.1&auto=format&fit=crop&w=200&q=80" alt="John Junghans">
+                                </div>
+                                <div>
+                                    <h4>John Junghans</h4>
+                                    <p>Commercial Property Owner</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p>"Great price for years of experience! Right Connection provided excellent service for our plumbing needs. They were responsive, professional, and delivered quality work that has stood the test of time. Highly recommend their services to anyone looking for reliable plumbing solutions."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.1&auto=format&fit=crop&w=200&q=80" alt="George Martinez">
+                                </div>
+                                <div>
+                                    <h4>George Martinez</h4>
+                                    <p>Residential Client</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p>"Mauro Diego was excellent to work with! Right Connection provided a great price for quality work. Their team was professional, arrived on time, and completed the job efficiently. The attention to detail was impressive, and they cleaned up perfectly afterward."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.1&auto=format&fit=crop&w=200&q=80" alt="Mauro Diego">
+                                </div>
+                                <div>
+                                    <h4>Mauro Diego</h4>
+                                    <p>Satisfied Customer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-nav">
+                    <div class="slider-dot active" data-slide="0"></div>
+                    <div class="slider-dot" data-slide="1"></div>
+                    <div class="slider-dot" data-slide="2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-bg">
+            <img src="https://images.unsplash.com/photo-1621967299229-c6a9666e5c4a?ixlib=rb-4.0.1&auto=format&fit=crop&w=1920&q=80" alt="Professional Plumbing Background">
+        </div>
+        
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready for Premium Plumbing Service?</h2>
+                <p>Contact us today for immediate assistance or schedule a consultation to discuss your plumbing needs with our expert team.</p>
+                
+                <div class="hero-btns" style="justify-content: center; margin-top: 40px;">
+                    <button id="ctaCallNowBtn" class="btn btn-primary">
+                        <i class="fas fa-phone-volume"></i> CALL NOW FOR SERVICE
+                    </button>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> CONTACT US
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Right Connection</h2>
+                <div class="divider"></div>
+                <p>Complete the form below and one of our expert consultants will contact you promptly to discuss your plumbing needs.</p>
+            </div>
+            
+            <div class="contact-form-container">
+                <div class="form-header">
+                    <h3>Premium Service Request</h3>
+                    <p>Fill out this form for immediate assistance or to schedule a consultation</p>
+                </div>
+                
+                <form id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter your email address" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Contact Number *</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Best number to reach you" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Required *</label>
+                            <select id="service" class="form-control" required>
+                                <option value="">Select a service</option>
+                                <option value="commercial">Commercial Plumbing</option>
+                                <option value="residential">Residential Service</option>
+                                <option value="municipal">Municipal Water Systems</option>
+                                <option value="emergency">Emergency Repair</option>
+                                <option value="maintenance">Regular Maintenance</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Service Details *</label>
+                        <textarea id="message" class="form-control" placeholder="Please describe your plumbing issue or service needs in detail" required></textarea>
+                    </div>
+                    
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary" style="min-width: 300px;">
+                            <i class="fas fa-paper-plane"></i> SUBMIT SERVICE REQUEST
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-wrench"></i>
+                        Right <span>Connection</span>
+                    </div>
+                    <p>Premium plumbing solutions with over 15 years of experience. We deliver exceptional craftsmanship and reliable service for all your plumbing needs, ensuring quality and customer satisfaction in every project.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Service Excellence</h4>
+                    <p><i class="fas fa-star"></i> 4.5+ Star Customer Rating</p>
+                    <p><i class="fas fa-award"></i> 15+ Years Experience</p>
+                    <p><i class="fas fa-check-circle"></i> Licensed & Insured</p>
+                    <p><i class="fas fa-clock"></i> Prompt & Reliable Service</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 Right Connection Plumbing. All Rights Reserved. | Premium Plumbing Solutions</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Preloader
+        window.addEventListener('load', function() {
+            const preloader = document.getElementById('preloader');
+            setTimeout(() => {
+                preloader.style.opacity = '0';
+                preloader.style.visibility = 'hidden';
+            }, 800);
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Call Now Buttons
+        const callButtons = ['callNowBtn', 'emergencyCallBtn', 'ctaCallNowBtn'];
+        
+        callButtons.forEach(btnId => {
+            const btn = document.getElementById(btnId);
+            if (btn) {
+                btn.addEventListener('click', function() {
+                    alert('Connecting you to Right Connection Plumbing...\n\n(Your call will be connected to our professional service team)');
+                });
+            }
+        });
+
+        // Testimonial Slider
+        const sliderTrack = document.querySelector('.testimonial-track');
+        const sliderDots = document.querySelectorAll('.slider-dot');
+        let currentSlide = 0;
+        let slideInterval;
+        
+        function updateSlider() {
+            sliderTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            sliderDots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+        
+        sliderDots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentSlide = index;
+                updateSlider();
+                resetInterval();
+            });
+        });
+        
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % sliderDots.length;
+            updateSlider();
+        }
+        
+        function resetInterval() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(nextSlide, 6000);
+        }
+        
+        slideInterval = setInterval(nextSlide, 6000);
+
+        // Form Submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const service = document.getElementById('service').value;
+            
+            // Simple validation
+            if (!name || !email || !service) {
+                alert('Please fill in all required fields');
+                return;
+            }
+            
+            // Show success message
+            alert(`Thank you ${name}! Your service request for ${service} has been received.\n\nOur Right Connection team will contact you promptly at the provided contact information.\n\nWe look forward to serving you!`);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Scroll animations
+        const fadeUpElements = document.querySelectorAll('.fade-up');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        fadeUpElements.forEach(el => observer.observe(el));
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Gallery item click
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const overlay = this.querySelector('.gallery-overlay');
+                const title = overlay.querySelector('h4').textContent;
+                alert(`Viewing: ${title}\n\nThis would open a detailed project view in a complete implementation.`);
+            });
+        });
+
+        // Add keyboard navigation for slider
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') {
+                currentSlide = (currentSlide - 1 + sliderDots.length) % sliderDots.length;
+                updateSlider();
+                resetInterval();
+            } else if (e.key === 'ArrowRight') {
+                currentSlide = (currentSlide + 1) % sliderDots.length;
+                updateSlider();
+                resetInterval();
+            }
+        });
+    </script>
+</body>
+</html>
